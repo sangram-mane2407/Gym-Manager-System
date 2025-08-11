@@ -53,7 +53,16 @@ To execute the below project, you will need the following requirements:
   - mysql –u root –p database_name < database_name.sql “press enter”
   
   This will complete the database transfer to your computer.
-## Contributor
-- Tai Quach <quachthientai@gmail.com>
+## 👥 Contributors
+
+- **Sangram Vijay Mane** – Developer & Maintainer
+   **Email**- sangrammane4988@gmail.com
+
 ## License & copyright
-Licensed under the [![Apche License](https://img.shields.io/github/license/quachthientai/gym-management-system?style=plastic)](LICENSE)
+MIT License
+
+Copyright (c) 2025 Sangram Vijay Mane
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files...
+
